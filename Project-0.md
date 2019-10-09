@@ -10,7 +10,7 @@ Sept 30 2019 Arlington .NET / Nick Escalona
 * display all order history of a customer
 * input validation
 * exception handling
-* persistent data (SQL); no products, prices, customers, etc. hardcoded in C#
+* persistent data (SQL, 3NF database); no products, prices, customers, etc. hardcoded in C#
 * logging
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
