@@ -9,6 +9,7 @@
     - deployed to Azure App Service
     - Entity Framework Core
         - DB should be on the cloud
+        - not SQL Server - probably PostgreSQL
         - all DB/network access should be async
     - server-side validation
     - support filtering or pagination on at least one resource
